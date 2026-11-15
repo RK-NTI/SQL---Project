@@ -1,4 +1,5 @@
 # SQL_Project
+# STRUCTURED QUERY LANGUAGE
 # 📊 Employees Management Salary Analysis(SQL, MySQL)
 •  Designed and analyzed an Employees Database using MySQL to solve real-world HR andpayroll business problems from multiple related tables.
 
