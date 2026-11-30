@@ -25,7 +25,6 @@
 • Transformed raw employee and payroll data into meaningful information that can support HR decision-making, salary analysis, workforce planning, and organizational analysis.
 
 
-# Data Analyst:
 
 
 # 📁 Project Structure:
